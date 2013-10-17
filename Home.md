@@ -1,4 +1,4 @@
-# Welcome to the ClassFactory wiki!
+Welcome to the ClassFactory wiki!
 
 ## Status Announce
 The current state of the development is suspended. I was looking for a way to invoke plugin export other way then Ant, because that wasn't worked. Came accross Maven but still not sure.
