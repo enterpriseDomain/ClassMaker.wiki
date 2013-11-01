@@ -1,6 +1,6 @@
 Welcome to the ClassSupplier wiki!
 
-To run it see [HowTo Run](HowTo-Run).
+To run it see [HowTo Run](wiki/HowTo-Run).
 
 Please, excuse me for name incosistency. It is work-in-progress.
 
