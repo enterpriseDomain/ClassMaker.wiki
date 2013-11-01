@@ -1,7 +1,5 @@
 Welcome to the ClassSupplier wiki!
 
-To run it see [HowTo Run][HowTo-Run].
-
 Please, excuse me for name incosistency. It is work-in-progress.
 
 ### Status Announce
