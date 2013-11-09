@@ -3,4 +3,4 @@ Welcome to the ClassSupplier wiki!
 To run it see [HowTo Run](wiki/HowTo-Run).
 
 ### Status Announce
-The new 0.7.2 version is commited. It works in Kepler and the export is now based on Maven.
+The new version is commited. It works with Kepler, export is now based on Maven and for generating the build config is used Xtend. It is planned to use Xtend for class generation templates.
