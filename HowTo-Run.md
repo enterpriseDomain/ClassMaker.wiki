@@ -1,3 +1,3 @@
-To use the library, import it to the Eclipse OSGi plugin's dependencies and satisfy subsequent dependencies.
+To use the library, import it to the Eclipse OSGi plug-in's dependencies and satisfy the subsequent ones.
 
 To run the test, install the JDK7 and Eclipse Modeling EPP, Xtend, m2e. Run Eclipse with workspace contained in the parent folder, because the ${../workspace_loc} folder will also be used. Set the Eclipse JRE to JavaSE-7 (in Preferences > Java > Installed JREs), clone the https://github.com/kirillzotkin/ClassSupplier.git repository importing all existing projects, and launch the JUnit Plug-in Test (JUnit version is 4) with Run As... context menu on ClassSupplierTests.java file.
