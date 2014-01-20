@@ -3,7 +3,7 @@ Welcome to the ClassSupplier wiki!
 To run it see [HowTo Run](wiki/HowTo-Run).
 
 ### Status Announce
-* Incore sample app along with E4 DI annotations support.
+* Started the Incore sample app (probably this is the good name for metamodel) along with E4 DI annotations support.
 
 * Minor update.
 
