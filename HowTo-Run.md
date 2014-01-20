@@ -1,10 +1,10 @@
 To use the library, import it to the Eclipse OSGi plug-in's dependencies and satisfy the subsequent ones. Launch the plug-in in workspace with some parent folder.
 To use the E4 DI import javax.inject plug-in and place the following code:
   
-   @Inject
-   ClassSupplier fieldName;  
-   /// ...  
-   EPackage result = fieldName.supply(model);  
+    @Inject
+    ClassSupplier fieldName;  
+    /// ...  
+    EPackage result = fieldName.supply(model);  
 
 See also [the sample](https://github.com/kirillzotkin/ClassSupplier/tree/master/org.classupplier.incore).
 
