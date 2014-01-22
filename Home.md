@@ -3,6 +3,8 @@ Welcome to the ClassSupplier wiki!
 To run it see [HowTo Run](wiki/HowTo-Run).
 
 ### Status Announce
+* Made it working on workspace with existing Domain projects.
+
 * Started the Incore sample app (probably this is the good name for metamodel) along with E4 DI annotations support.
 
 * Minor update.
