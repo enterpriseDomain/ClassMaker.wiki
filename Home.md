@@ -1,6 +1,6 @@
 Welcome to the ClassSupplier wiki!
 
-To run it see [HowTo Run](wiki/HowTo-Run).
+To run it see [HowTo Run](wiki/How To Run).
 
 This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/class-supplier/.
 
