@@ -2,7 +2,7 @@ To use the ClasSupplier, import it to the Eclipse OSGi plug-in's dependencies an
 To use the E4 DI, import **javax.inject**, **org.eclipse.e4.core.di** and **org.eclipse.e4.core.contexts** plug-ins and place the following client code:
   
     @Inject
-    ClassSupplier fieldName;  
+    ClasSupplier fieldName;  
     //...  
     EPackage result = fieldName.supply(model);  
 
