@@ -1,4 +1,4 @@
-To use the ClassSupplier, import it to the Eclipse OSGi plug-in's dependencies and satisfy the subsequent ones. 
+To use the ClasSupplier, import it to the Eclipse OSGi plug-in's dependencies and satisfy the subsequent ones. 
 To use the E4 DI, import **javax.inject**, **org.eclipse.e4.core.di** and **org.eclipse.e4.core.contexts** plug-ins and place the following client code:
   
     @Inject
@@ -8,4 +8,4 @@ To use the E4 DI, import **javax.inject**, **org.eclipse.e4.core.di** and **org.
 
 The `result` varible will contain generated EPackage. See also [the sample](https://github.com/kirillzotkin/ClasSupplier/tree/master/org.classupplier.incore).
 
-To run the tests, install the JDK7 (or 6) and Eclipse Modeling EPP, Xtend, m2e. Run Eclipse within workspace contained in the parent folder, because ${../workspace_loc} folder will also be used. Set the Eclipse JRE to JavaSE-7 (or 6) (in Preferences > Java > Installed JREs), clone the https://github.com/kirillzotkin/ClasSupplier.git repository importing all existing projects, and launch the JUnit Plug-in Test with Run As... context menu on ClassSupplierTests.java file.
+To run the tests, install the JDK7 (or 6) and Eclipse Modeling EPP, Xtend, m2e. Run Eclipse within workspace contained in the parent folder, because ${../workspace_loc} folder will also be used. Set the Eclipse JRE to JavaSE-7 (or 6) (in Preferences > Java > Installed JREs), clone the https://github.com/kirillzotkin/ClasSupplier.git repository importing all existing projects, and launch the JUnit Plug-in Test with Run As... context menu on ClasSupplierTests.java file.
