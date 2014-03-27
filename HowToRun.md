@@ -1,4 +1,4 @@
-To use the ClasSupplier, import it to the Eclipse OSGi plug-in's dependencies and satisfy the subsequent ones. 
+To use the ClasSupplier, [download](https://github.com/kirillzotkin/ClasSupplier/releases) it, import to the Eclipse OSGi plug-in's dependencies and satisfy the subsequent ones. 
 To use the E4 DI, import **javax.inject**, **org.eclipse.e4.core.di** and **org.eclipse.e4.core.contexts** plug-ins and place the following client code:
   
     @Inject
