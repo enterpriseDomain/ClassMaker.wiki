@@ -9,7 +9,7 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
  * Add the generation templates extendability to allow more complicated behavour around the model's set of classes
  * Switch from EMF Ecore to your own self-reflective or non-self-reflective meta-model or add meta-model level between model and Ecore meta-metamodel
  * Switch from OSGi as a deployment and loading facility to, for instance, JEE container
- * Generalize the generation templates, Java code or XMI resources as a resource representation for logical model
+ * Generalize the generation templates, Java code or XMI resources as a resource representation for logical model of any meta- level
 
 
 
