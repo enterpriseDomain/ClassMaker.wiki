@@ -14,6 +14,7 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 
 ### Status Announce
+* Refused Xtend due to limited need. Maybe later.
 * Returned Java SE 6 compliance, minor updates.
 
 * Made it working on workspace with existing Domain projects.
