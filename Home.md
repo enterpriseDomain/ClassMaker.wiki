@@ -19,7 +19,7 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 * Made it working on workspace with existing Domain projects.
 
-* Started the Incore sample app (probably this is the good name for metamodel) along with E4 DI annotations support.
+* Started the InCore sample app (probably this is the good name for metamodel) along with E4 DI annotations support.
 
 * Minor update.
 
