@@ -5,15 +5,8 @@ To run it see [HowToRun](HowToRun).
 This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/class-supplier/.
 
 
-### Future plans
- * Add the generation templates extendability to allow more complicated behavour around the model's set of classes
- * Switch from EMF Ecore to your own self-reflective or non-self-reflective meta-model or add meta-model level between model and Ecore meta-metamodel
- * Switch from OSGi as a deployment and loading facility to, for instance, JEE container
- * Generalize the generation templates, Java code or XMI resources as a resource representation for logical model of any meta- level
-
-
-
 ### Status Announce
+* Works with Luna.
 * Refuse Xtend due to limited use.
 * Returned Java SE 6 compliance, minor updates.
 
@@ -24,3 +17,10 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 * Minor update.
 
 * The new version is commited. It works with Kepler, export is now based on Maven and for generating of the build config is used Xtend. It is planned to use Xtend for class generation templates.
+
+
+### Future plans
+ * Add the generation templates extendability to allow more complicated behavour around the model's set of classes
+ * Switch from EMF Ecore to your own self-reflective or non-self-reflective meta-model or add meta-model level between model and Ecore meta-metamodel
+ * Switch from OSGi as a deployment and loading facility to, for instance, JEE container
+ * Generalize the generation templates, Java code or XMI resources as a resource representation for logical model of any meta- level
