@@ -6,7 +6,6 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 
 ### Status Announce
-* Works with Luna.
 * Refuse Xtend due to limited use.
 * Returned Java SE 6 compliance, minor updates.
 
