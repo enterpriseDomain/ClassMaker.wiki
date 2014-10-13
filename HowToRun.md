@@ -10,7 +10,8 @@ To use the E4 DI, import **javax.inject**, **org.eclipse.e4.core.di** and **org.
 
 			@Override
 			protected void supplyCompleted(EPackage ePackage) {
-                            ...
+                            // TODO implement
+                            //...
 			}
 		});
     artifact.produce(new NullProgressMonitor());
