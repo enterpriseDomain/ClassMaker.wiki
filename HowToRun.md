@@ -13,7 +13,7 @@ To use the E4 DI, import **javax.inject**, **org.eclipse.e4.core.di** and **org.
                             ...
 			}
 		});
-		artifact.produce(new NullProgressMonitor());
+    artifact.produce(new NullProgressMonitor());
 
 
 The `ePackage` parameter will contain the generated in runtime EPackage. See also the [sample](https://github.com/kirillzotkin/ClassSupplier/tree/master/org.classupplier.incore).
