@@ -5,7 +5,7 @@ To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-in
     @Inject
     ClassSupplier classSupplier;  
     //...  
-    Contribution contribution = service.getWorkspace().createContribution(
+    Contribution contribution = classSupplier.getWorkspace().createContribution(
 				dynamicEPackage);
     Future<? extends EPackage> result = contribution
     		.construct(new NullProgressMonitor());
