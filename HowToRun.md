@@ -11,7 +11,7 @@ To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-in
     		.construct(new NullProgressMonitor());
     EPackage ePackage = result.get();
     
-The `ePackage` parameter will contain the generated in runtime EPackage. See also the [sample](https://github.com/kirillzotkin/ClassSupplier/tree/master/org.classupplier.sample).
+The `ePackage` variable will contain the generated in runtime EPackage. See also the [sample](https://github.com/kirillzotkin/ClassSupplier/tree/master/org.classupplier.sample).
 
 ## Tests
 To run the tests, install the JDK8 (or 7) and Eclipse with EMF SDK (maybe with Diagram Editor for Ecore (SDK)) and PDE. Run Eclipse within workspace contained in the parent folder, because ${../workspace_loc} folder will also be used. Set the Eclipse JRE to JavaSE-7 (in Preferences > Java > Installed JREs), Compiler compliance level to 1.7 (Preferences > Java > Compiler), open the Git perspective, clone the https://github.com/kirillzotkin/ClassSupplier.git repository, import projects, and launch the JUnit Plug-in Test with Run As... context menu on **org.classupplier.test** project. The progress will be displayed in the Console View.
