@@ -6,6 +6,8 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 
 ### Status Announce
+* Works with Mars.
+
 * Works with Luna SR1.
 
 * Refuse Xtend due to limited use.
