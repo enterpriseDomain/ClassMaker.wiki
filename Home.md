@@ -1,4 +1,4 @@
-Welcome to the ClassSupplier wiki!
+Welcome to ClassSupplier wiki!
 
 To run it see [HowToRun](HowToRun).
 
