@@ -2,7 +2,7 @@ Welcome to ClassSupplier wiki!
 
 To run it see [HowToRun](HowToRun).
 
-This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/class-supplier/.
+This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/class-supplier/ _(archived)_.
 
 
 ### Status Announce
