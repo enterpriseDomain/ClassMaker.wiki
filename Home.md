@@ -31,4 +31,4 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
  * Switch from OSGi deployment and loading facility to JEE container
  * Resource-based API for projects, models, binary files and for code, as well as templates
  * Storage technology agnostic resources
- * EMF model distribution & discovery
+ * EMF model network distribution & discovery
