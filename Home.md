@@ -27,8 +27,8 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 ### Future plans
  * Add the generation templates extendability to allow to create more complicated behavour around model's set of classes
- * Switch from EMF Ecore to your own self-reflective or non-self-reflective meta-model or add meta-model level between model and Ecore meta-metamodel
- * Switch from OSGi as a deployment and loading facility to, for instance, JEE container
+ * Switch from EMF Ecore to your own meta-circular or non-meta-circular meta-model, or in other words, add meta-model level between the model and Ecore meta-metamodel
+ * Switch from OSGi deployment and loading facility to JEE container
  * Resource-based API for projects, models, binary files and code, as well as templates
  * Storage technology agnostic resources
  * EMF model distribution & discovery
