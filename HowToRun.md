@@ -45,7 +45,7 @@ The `ePackage` variable soon will contain the EPackage generated in runtime. See
 To run the tests, install the JDK and Eclipse. Run Eclipse within workspace contained in the parent folder, because ${../workspace_loc} folder will also be used.
 
 
-Open the Git perspective, clone the https://github.com/kyrillzotkin/ClassSupplier.git repository, import projects, and launch the **JUnit Plug-in Tes**t with **Run As..**. context menu on **org.classupplier.tests** project.
+Open the Git perspective, clone the https://github.com/kyrillzotkin/ClassSupplier.git repository, import projects, and launch the **JUnit Plug-in Test** with **Run As...** context menu on **org.classupplier.tests** project.
 
 
 The progress will be displayed in the Console View.
