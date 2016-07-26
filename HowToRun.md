@@ -22,7 +22,7 @@ Right click on the newly cloned repository on the **Git Repositories** view and 
 
 Open **org.classupplier.target.target** file in **org.classupplier.target** project and click the "Set as Target Platform" link.
 
-Next steps are the same as in following sections.
+Next steps are the same as in the following sections.
 
 ## Usage
 To use the ClassSupplier, [download it](https://github.com/kyrillzotkin/ClassSupplier/releases), import to the Eclipse OSGi plug-in's dependencies and satisfy the subsequent ones. 
