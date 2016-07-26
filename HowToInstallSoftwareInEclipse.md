@@ -1,2 +1,2 @@
-## How To install software in eclipse using update sites
+## How to install software in eclipse using update sites
 
