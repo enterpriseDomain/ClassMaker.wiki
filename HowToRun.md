@@ -6,7 +6,7 @@ Install [eclipse](http://www.eclipse.org/downloads/eclipse-packages/), for examp
 Launch it and open the **Git** perspective with the menu **Window > Perspective > Open Perspective > Other...**.
 
 
-Click **Clone a Git repository**. If in the wizard page **Select Repository Source** there are no **GitHub** entry, see below or [install](../HowToInstallSoftwareInEclipse) **Eclipse GitHub integration with task focused interface** feature from current release train update site. On the next page Search the GitHub for repository by name, i.e. ClassSupplier. On the next page, select the branch, and then choose the destination directory. Click Finish.
+Click **Clone a Git repository**. If in the wizard page **Select Repository Source** there are no **GitHub** entry, see below or [install](wiki/HowToInstallSoftwareInEclipse) **Eclipse GitHub integration with task focused interface** feature from current release train update site. On the next page Search the GitHub for repository by name, i.e. ClassSupplier. On the next page, select the branch, and then choose the destination directory. Click Finish.
 
 
 Alternatively, on the first page of **Clone Git Repository** wizard you can select a **Clone URI** and paste the https://github.com/kyrillzotkin/ClassSupplier.git URL. Following steps are the same.
