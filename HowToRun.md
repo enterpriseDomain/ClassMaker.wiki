@@ -1,3 +1,29 @@
+
+## Build Locally
+Install [eclipse](http://www.eclipse.org/downloads/eclipse-packages/), for example a [package for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neonr) for your platform.
+
+
+Launch it and open the **Git** perspective with the menu **Window > Perspective > Open Perspective > Other...**.
+
+
+Click **Clone a Git repository**. If in the wizard page **Select Repository Source** there are no **GitHub** entry, see below or [install](../HowToInstallSoftwareInEclipse) **Eclipse GitHub integration with task focused interface** feature from current release train update site. On the next page Search the GitHub for repository by name, i.e. ClassSupplier. On the next page, select the branch, and then choose the destination directory. Click Finish.
+
+
+Alternatively, on the first page of **Clone Git Repository** wizard you can select a **Clone URI** and paste the https://github.com/kyrillzotkin/ClassSupplier.git URL. Following steps are the same.
+
+
+Right click on the newly cloned repository on the **Git Repositories** view and select the **Import Projects...** menu item. Select the root of working tree. On the next page you can choose specific projects. Select the leaf projects. **org.classupplier** from **bundles** folder and **org.classupplier.target** from **releng** is required to run the build.
+
+
+**org.classupplier.tests** are also neccessary if you want to run tests.
+
+
+***
+
+Open **org.classupplier.target.target** file in **org.classupplier.target** project and click the "Set as Target Platform" link.
+
+Next steps are the same as in following sections.
+
 ## Usage
 To use the ClassSupplier, [download it](https://github.com/kyrillzotkin/ClassSupplier/releases), import to the Eclipse OSGi plug-in's dependencies and satisfy the subsequent ones. 
 To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-ins and place the following client code:
