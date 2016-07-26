@@ -12,7 +12,7 @@ Click **Clone a Git repository**. If in the wizard page **Select Repository Sour
 Alternatively, on the first page of **Clone Git Repository** wizard you can select a **Clone URI** and paste the https://github.com/kyrillzotkin/ClassSupplier.git URL. Following steps are the same.
 
 
-Right click on the newly cloned repository on the **Git Repositories** view and select the **Import Projects...** menu item. Select the root of working tree. On the next page you can choose specific projects. Select the leaf projects. **org.classupplier** from **bundles** folder and **org.classupplier.target** from **releng** is required to run the build.
+Right click on the newly cloned repository on the **Git Repositories** view and select the **Import Projects...** menu item. Select the root of working tree. On the next page you can choose specific projects. Select the leaf projects. **org.classupplier** from **bundles** folder and **org.classupplier.target** from **releng** are required to run the build.
 
 
 **org.classupplier.tests** are also neccessary if you want to run tests.
