@@ -40,4 +40,10 @@ To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-in
 The `ePackage` variable soon will contain the EPackage generated in runtime. See also the [sample](https://github.com/kyrillzotkin/ClassSupplier/tree/master/examples/org.classupplier.sample).
 
 ## Tests
-To run the tests, install the JDK and Eclipse. Run Eclipse within workspace contained in the parent folder, because ${../workspace_loc} folder will also be used. Open the Git perspective, clone the https://github.com/kyrillzotkin/ClassSupplier.git repository, import projects, and launch the JUnit Plug-in Test with Run As... context menu on **org.classupplier.tests** project. The progress will be displayed in the Console View.
+To run the tests, install the JDK and Eclipse. Run Eclipse within workspace contained in the parent folder, because ${../workspace_loc} folder will also be used.
+
+
+Open the Git perspective, clone the https://github.com/kyrillzotkin/ClassSupplier.git repository, import projects, and launch the JUnit Plug-in Test with Run As... context menu on **org.classupplier.tests** project.
+
+
+The progress will be displayed in the Console View.
