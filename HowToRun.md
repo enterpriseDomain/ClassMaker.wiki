@@ -3,7 +3,7 @@
 Install [eclipse](http://www.eclipse.org/downloads/eclipse-packages/), for example a [package for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neonr) for your platform.
 
 
-Launch it and open the **Git** perspective with the menu **Window > Perspective > Open Perspective > Other...**.
+Launch it with workspace contained in the parent folder (see [below](wiki/HowToRun#tests)) and open the **Git** perspective with the menu **Window > Perspective > Open Perspective > Other...**.
 
 
 Click **Clone a Git repository**. If in the wizard page **Select Repository Source** there are no **GitHub** entry, see below or [install](../wiki/HowToInstallSoftwareInEclipse) **Eclipse GitHub integration with task focused interface** feature from current release train update site. On the next page Search the GitHub for repository by name, i.e. ClassSupplier. On the next page, select the branch, and then choose the destination directory. Click Finish.
