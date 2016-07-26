@@ -48,4 +48,4 @@ To run the tests, install the JDK and Eclipse. Run Eclipse within workspace cont
 Open the Git perspective, clone the https://github.com/kyrillzotkin/ClassSupplier.git repository, import projects, and launch the **JUnit Plug-in Test** with **Run As...** context menu on **org.classupplier.tests** project.
 
 
-The progress will be displayed in the Console View.
+The progress will be displayed in the **Console** View.
