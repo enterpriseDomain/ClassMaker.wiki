@@ -1,5 +1,5 @@
 
-## Build Locally
+## Build locally
 Install [eclipse](http://www.eclipse.org/downloads/eclipse-packages/), for example a [package for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neonr) for your platform.
 
 
