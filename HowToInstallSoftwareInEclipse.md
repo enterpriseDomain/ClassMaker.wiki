@@ -1,6 +1,6 @@
 ## How to install software in eclipse using update sites
 
-Choose **Help > Install New Software...** menu item.
+Select **Help > Install New Software...** menu item.
 
 
 In opened **Install** wizard paste provided or select the Update Site URL from drop-down list **Work with**.
