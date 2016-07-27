@@ -49,3 +49,6 @@ Open the Git perspective, clone the https://github.com/kyrillzotkin/ClassSupplie
 
 
 The progress will be displayed in the **Console** View.
+
+## Troubleshooting
+If in the **Console** appears exception like `org.osgi.framework.BundleException: Could not resolve module`, open the **Run Configurations**, select your launch configuration, go to **Plug-ins** tab, and in drop-down list **Launch with** select "plug-ins selected below only" instead of "all workspace and enabled target plug-ins". Then press the **Deselect All** button, check your plug-in and press the **Add Required Plug-ins** button. Press **Apply**.
