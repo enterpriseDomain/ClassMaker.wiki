@@ -51,7 +51,7 @@ Open the Git perspective, clone the https://github.com/kyrillzotkin/ClassSupplie
 The progress will be displayed in the **Console** View.
 
 ## Headless build
-If you want to run a build without launching eclipse UI, maybe the Ant CLI will be suffice. It uses eclipse to run PDE Build and launches **org.eclipse.ant.core.antRunner** application.
+If you want to run a build without launching the Eclipse UI, maybe the Ant CLI will be suffice. It uses eclipse to run PDE Build and launches **org.eclipse.ant.core.antRunner** application.
 
 Go to http://download.eclipse.org/eclipse/downloads/. Choose version, preferrably the latest stable release. Download the eclipse SDK for your platform and extract to directory. Open the command line `cd` to this dir and execute:
 
