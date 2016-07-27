@@ -9,4 +9,4 @@ Click **Next**, **Next** on reviewing the items to be installed, decide whether 
 
 Wait until software is installed, maybe answering some questions along the way (like, do you trust the untrusted software provider?), and click **Yes** about restarting eclipse or click **No** to restart it later manually.
 
-Upon restarting the software you have chosen should be installed and ready to use.
+Upon restart the software you have chosen should be installed and ready to use.
