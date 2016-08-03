@@ -56,6 +56,8 @@ If you want to run a build without launching the Eclipse UI, maybe the Ant CLI w
 First, in Eclipse right-click the `org.classupplier/plugin.xml`, choose **Plug-in Tools > Create Ant Build File**.
  
 Then go to http://download.eclipse.org/eclipse/downloads/. Choose version, preferrably the latest stable release. Download the "Eclipse SDK" for your platform and extract to directory. Open the command line `cd` to this dir and execute:
+
+
 `java -jar eclipse/plugins/org.eclipse.equinox.launcher_<version> -application org.eclipse.ant.core.antRunner -buildfile <path to ClassSupplier repo>/bundles/org.classupplier/build.xml`.
 
 
