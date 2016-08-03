@@ -50,6 +50,16 @@ Open the Git perspective, clone the https://github.com/kyrillzotkin/ClassSupplie
 
 The progress will be displayed in the **Console** View.
 
+## Headless build
+If you want to run a build without launching the Eclipse UI, maybe the Ant CLI will be suffice. It uses Eclipse SDK to run PDE Build and launches **org.eclipse.ant.core.antRunner** application.
+
+First, in Eclipse right-click the `org.classupplier/plugin.xml`, choose **Plug-in Tools > Create Ant Build File**.
+ 
+Then go to http://download.eclipse.org/eclipse/downloads/. Choose version, preferrably the latest stable release. Download the "Eclipse SDK" for your platform and extract to directory. Open the command line `cd` to this dir and execute:
+`java -jar eclipse/plugins/org.eclipse.equinox.launcher_<version> -application org.eclipse.ant.core.antRunner -buildfile <path to ClassSupplier repo>/bundles/org.classupplier/build.xml`.
+
+
+The results of the build should be in `org.classupplier/@dot` folder.
 
 ## Troubleshooting
 If in the **Console** appears exception like `org.osgi.framework.BundleException: Could not resolve module`, open the **Run Configurations**, select your launch configuration, go to **Plug-ins** tab, and in drop-down list **Launch with** select "plug-ins selected below only" instead of "all workspace and enabled target plug-ins". Then press the **Deselect All** button, check your plug-in and press the **Add Required Plug-ins** button. Press **Apply**.
