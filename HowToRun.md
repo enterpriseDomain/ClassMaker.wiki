@@ -1,4 +1,27 @@
 
+## Usage
+To use the ClassSupplier, [download it](https://github.com/kyrillzotkin/ClassSupplier/archive/master.zip), import to the Eclipse OSGi plug-in's dependencies and satisfy the subsequent ones. 
+
+
+To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-ins and place the following client code:
+  
+    @Inject
+    ClassSupplier classSupplier;  
+    //...  
+    EPackage result = classSupplier.create(dynamicEPackage);
+
+    
+The `result` variable will contain the EPackage generated in runtime. See also the [sample](https://github.com/kyrillzotkin/ClassSupplier/tree/master/examples/org.enterprisedomain.sample/).
+
+## Tests
+To run the tests, install the JDK and Eclipse. Run Eclipse within workspace contained in the parent folder, because ${../workspace_loc} folder will also be used.
+
+
+Open the Git perspective, clone the https://github.com/kyrillzotkin/ClassSupplier.git repository, import projects, and launch the **JUnit Plug-in Test** with **Run As...** context menu on **org.classupplier.tests** project.
+
+
+The progress will be displayed in the **Console** View.
+
 ## Build locally
 Install [eclipse](http://www.eclipse.org/downloads/eclipse-packages/), for example a [package for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neonr) for your platform.
 
@@ -22,33 +45,7 @@ Right click on the newly cloned repository on the **Git Repositories** view and 
 
 Open **org.classupplier.target.target** file in **org.classupplier.target** project and click the "Set as Target Platform" link.
 
-Next steps are the same as in the following sections.
-
-## Usage
-To use the ClassSupplier, [download it](https://github.com/kyrillzotkin/ClassSupplier/releases), import to the Eclipse OSGi plug-in's dependencies and satisfy the subsequent ones. 
-
-
-To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-ins and place the following client code:
-  
-    @Inject
-    ClassSupplier classSupplier;  
-    //...  
-    Contribution contribution = classSupplier.getWorkspace().createContribution(
-				dynamicEPackage);
-    Future<? extends EPackage> result = contribution
-    		.construct(new NullProgressMonitor());
-    EPackage ePackage = result.get();
-    
-The `ePackage` variable soon will contain the EPackage generated in runtime. See also the [sample](https://github.com/kyrillzotkin/ClassSupplier/tree/master/examples/org.classupplier.sample).
-
-## Tests
-To run the tests, install the JDK and Eclipse. Run Eclipse within workspace contained in the parent folder, because ${../workspace_loc} folder will also be used.
-
-
-Open the Git perspective, clone the https://github.com/kyrillzotkin/ClassSupplier.git repository, import projects, and launch the **JUnit Plug-in Test** with **Run As...** context menu on **org.classupplier.tests** project.
-
-
-The progress will be displayed in the **Console** View.
+Next steps are the same as in other sections.
 
 ## Headless build
 If you want to run a build without launching the Eclipse UI, maybe the Ant CLI will be suffice. It uses Eclipse SDK to run PDE Build and launches **org.eclipse.ant.core.antRunner** application.
