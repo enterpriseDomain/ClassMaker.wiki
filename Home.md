@@ -1,4 +1,4 @@
-Welcome to ClassSupplier wiki!
+Welcome to ClassMaker wiki!
 
 To run it see [HowToRun](HowToRun).
 
@@ -16,7 +16,7 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 * Made it working on workspace with existing Domain projects.
 
-* Started the [sample app](/kirillzotkin/ClassSupplier/tree/master/org.classupplier.sample) along with E4 DI annotations support.
+* Started the [sample app](/kirillzotkin/ClassMaker/tree/master/org.classmaker.sample) along with E4 DI annotations support.
 
 * Minor update.
 
