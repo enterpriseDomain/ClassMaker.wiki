@@ -32,7 +32,7 @@ Launch it with the workspace contained in the parent folder (see [below](../wiki
 Click **Clone a Git repository**. If in the wizard page **Select Repository Source** there are no **GitHub** entry, see below or [install](../wiki/HowToInstallSoftwareInEclipse) **Eclipse GitHub integration with task focused interface** feature from current release train update site. On the next page **Search** the GitHub for repository by name, i.e. _ClassMaker_. On the next page, select the branch, and then choose the destination directory. Click **Finish**.
 
 
-Alternatively, on the first page of **Clone Git Repository** wizard you can select a **Clone URI** and paste the https://github.com/kyrillzotkin/ClassMaker.git URL. Following steps are the same.
+Alternatively, on the first page of **Clone Git Repository** wizard you can select a **Clone URI** and paste the https://github.com/kyrillzotkin/ClassMaker.git URL. The following steps are the same.
 
 
 Right click on the newly cloned repository on the **Git Repositories** view and select the **Import Projects...** menu item. Select the root of Working Tree. On the next page you can choose specific projects. Select the leaf projects. **org.enterprisedomain.classmaker** from **bundles** folder and **org.enterprisedomain.classmaker.target** from **releng** are required to run the build.
