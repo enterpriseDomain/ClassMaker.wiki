@@ -11,13 +11,13 @@ To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-in
     EPackage result = classMaker.produce(dynamicEPackage);
 
     
-The `result` variable will contain the EPackage generated in runtime. See also the [sample](https://github.com/kyrillzotkin/ClassMaker/tree/master/examples/org.enterprisedomain.sample/).
+The `result` variable will contain the EPackage generated in runtime. See also the [sample](https://github.com/enterpriseDomain/ClassMaker/tree/master/examples/org.enterprisedomain.sample/).
 
 ## Tests
 To run the tests, install the JDK and Eclipse. Run Eclipse within workspace contained in the parent folder, because the ${../workspace_loc} folder will also be used.
 
 
-Open the Git perspective, clone the https://github.com/kyrillzotkin/ClassMaker.git repository, import projects, and launch the **JUnit Plug-in Test** with **Run As...** context menu on **org.enterprisedomain.classmaker.tests** project.
+Open the Git perspective, clone the https://github.com/enterpriseDomain/ClassMaker.git repository, import projects, and launch the **JUnit Plug-in Test** with **Run As...** context menu on **org.enterprisedomain.classmaker.tests** project.
 
 
 The progress will be displayed in the **Console** View.
@@ -32,7 +32,7 @@ Launch it with the workspace contained in the parent folder (see [below](../wiki
 Click **Clone a Git repository**. If in the wizard page **Select Repository Source** there are no **GitHub** entry, see below or install **Eclipse GitHub integration with task focused interface** feature from the [EGit GitHub update site](http://download.eclipse.org/egit/github/updates). On the next page **Search** the GitHub for repository by name, i.e. _ClassMaker_. On the next page, select the branch, and then choose the destination directory. Click **Finish**.
 
 
-Alternatively, on the first page of **Clone Git Repository** wizard you can select a **Clone URI** and paste the https://github.com/kyrillzotkin/ClassMaker.git URL. The following steps are the same.
+Alternatively, on the first page of **Clone Git Repository** wizard you can select a **Clone URI** and paste the https://github.com/enterpriseDomain/ClassMaker.git URL. The following steps are the same.
 
 
 Right click on the newly cloned repository on the **Git Repositories** view and select the **Import Projects...** menu item. Select the root of Working Tree. On the next page you can choose specific projects. Select the leaf projects. **org.enterprisedomain.classmaker** from **bundles** folder and **org.enterprisedomain.classmaker.target** from **releng** are required to run the build.
