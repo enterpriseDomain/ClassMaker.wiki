@@ -6,9 +6,9 @@ To use the ClassMaker, install it from [update site](https://dl.bintray.com/kyri
 To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-ins and place the following client code:
   
     @Inject
-    ClassPlant classMaker;  
+    ClassMakerPlant classMaker;  
     //...  
-    EPackage result = classMaker.create(dynamicEPackage);
+    EPackage result = classMaker.produce(dynamicEPackage);
 
     
 The `result` variable will contain the EPackage generated in runtime. See also the [sample](https://github.com/kyrillzotkin/ClassMaker/tree/master/examples/org.enterprisedomain.sample/).
