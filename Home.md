@@ -18,7 +18,7 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 * Made it working on workspace with existing Domain projects.
 
-* Started the [sample app](/kirillzotkin/ClassMaker/tree/master/org.classmaker.sample) along with E4 DI annotations support.
+* Started the [sample app](/kirillzotkin/ClassMaker/tree/master/examples/org.enterprisedomain.sample) along with E4 DI annotations support.
 
 * Minor update.
 
@@ -26,7 +26,7 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 
 ### Future plans
- * Add the generation templates extendability to allow to create more complicated behavour around model's set of classes
+ * Add the generation templates extensibility to allow to create more complicated behavour around model's set of classes
  * Add JEE container deployment and loading facility besides OSGi 
  * Resource-based API for projects, models, binary files and for code, as well as templates
  * Storage-technology-agnostic resources
