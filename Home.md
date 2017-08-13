@@ -26,7 +26,7 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 
 ### Future plans
- * Add the generation templates extensibility to allow to create more complicated behavour around model's set of classes
+ * Add the generation templates extensibility to allow to create more complex behavour around model's set of classes
  * Add JEE container deployment and loading facility besides OSGi 
  * Resource-based API for projects, models, binary files and for code, as well as templates
  * Storage-technology-agnostic resources
