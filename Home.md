@@ -18,7 +18,7 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 * Made it working on workspace with existing Domain projects.
 
-* Started the [sample app](/kirillzotkin/ClassMaker/tree/master/examples/org.enterprisedomain.sample) along with E4 DI annotations support.
+* Started the [sample app](/enterpriseDomain/ClassMaker/tree/master/examples/org.enterprisedomain.sample/) along with E4 DI annotations support.
 
 * Minor update.
 
