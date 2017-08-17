@@ -6,7 +6,7 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 
 ### Status Announce
-* Works on Oxygen.
+* New version 0.7.9 works on Oxygen.
 * Works on Neon R3. Meta-models of any meta-level are possible.
 
 * Added support for changing EPackage after generation.
