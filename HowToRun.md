@@ -1,6 +1,6 @@
 
 ## Usage
-To use the ClassMaker, install it from [update site](https://dl.bintray.com/enterprisedomain/ClassMaker/) and import to the Eclipse OSGi plug-in's dependencies. 
+To use the ClassMaker, [install](http://www.vogella.com/tutorials/EclipseTargetPlatform/article.html) it from the [update site](https://dl.bintray.com/enterprisedomain/ClassMaker/) and import to the Eclipse OSGi plug-in's dependencies. 
 
 
 To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-ins and place the following client code to injected class:
