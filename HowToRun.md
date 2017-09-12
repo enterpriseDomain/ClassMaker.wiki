@@ -13,14 +13,6 @@ To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-in
     
 The `result` variable will contain the EPackage generated in runtime. See also the [sample](https://github.com/enterpriseDomain/ClassMaker/tree/master/examples/org.enterprisedomain.sample/).
 
-## Tests
-To run the tests, install the JDK and Eclipse. Better, run Eclipse within workspace contained in the parent folder, because the ${../workspace_loc} folder will also be used (for junit-workspace).
-
-
-Open the Git perspective, clone the https://github.com/enterpriseDomain/ClassMaker.git repository, import projects, and launch the **JUnit Plug-in Test** with **Run As...** context menu on **org.enterprisedomain.classmaker.tests** project.
-
-
-The progress will be displayed in the **Console** View.
 
 ## Build locally
 Install [eclipse](http://www.eclipse.org/downloads/eclipse-packages/), for example a [package for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neonr) for your platform.
@@ -46,6 +38,17 @@ Right click on the newly cloned repository on the **Git Repositories** view and 
 Open **org.enterprisedomain.classmaker.target.target** file in **org.enterprisedomain.classmaker.target** project and click the "Set as Target Platform" link.
 
 Next steps are the same as in other sections.
+
+
+## Tests
+To run the tests, just install the JDK and Eclipse. Better, run Eclipse within workspace contained in the parent folder, because the ${../workspace_loc} folder will also be used (for junit-workspace).
+
+
+Open the Git perspective, clone the https://github.com/enterpriseDomain/ClassMaker.git repository, import projects, and launch the **JUnit Plug-in Test** with **Run As...** context menu on **org.enterprisedomain.classmaker.tests** project.
+
+
+The progress will be displayed in the **Console** View.
+
 
 ## Headless build
 If you want to run a build without launching the Eclipse UI, maybe the Ant CLI will be suffice. It uses Eclipse SDK to run PDE Build and launches **org.eclipse.ant.core.antRunner** application.
