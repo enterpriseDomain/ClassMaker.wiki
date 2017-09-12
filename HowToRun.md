@@ -8,7 +8,7 @@ To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-in
     @Inject
     ClassMakerPlant classMaker;  
     //...  
-    EPackage result = classMaker.produce(dynamicEPackage);
+    EPackage result = classMaker.make(dynamicEPackage);
 
     
 The `result` variable will contain the EPackage generated in runtime. See also the [sample](https://github.com/enterpriseDomain/ClassMaker/tree/master/examples/org.enterprisedomain.sample/).
