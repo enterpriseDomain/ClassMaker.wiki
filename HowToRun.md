@@ -63,5 +63,6 @@ Then go to http://download.eclipse.org/eclipse/downloads/. Choose version, prefe
 
 The results of the build should be in `org.enterprisedomain.classmaker/@dot` folder.
 
+
 ## Troubleshooting
 If an exception like `org.osgi.framework.BundleException: Could not resolve module` appears in the **Console**, open the **Run Configurations**, select your launch configuration, go to **Plug-ins** tab, and in drop-down list **Launch with** select "plug-ins selected below only" instead of "all workspace and enabled target plug-ins". Then press the **Deselect All** button, check your plug-in and press the **Add Required Plug-ins** button. Press **Apply**.
