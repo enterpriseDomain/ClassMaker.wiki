@@ -3,7 +3,7 @@
 To use the ClassMaker, install it from [update site](https://dl.bintray.com/enterprisedomain/ClassMaker/) and import to the Eclipse OSGi plug-in's dependencies. 
 
 
-To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-ins and place the following client code:
+To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-ins and place the following client code to injected class:
   
     @Inject
     ClassMakerPlant classMaker;  
@@ -13,6 +13,9 @@ To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-in
     
 The `result` variable will contain the EPackage generated in runtime. See also the [sample](https://github.com/enterpriseDomain/ClassMaker/tree/master/examples/org.enterprisedomain.sample/).
 
+
+In case, if client class is not injected, `ClassMakerPlant` could be imported like any ordinary OSGi service.
+See, for example, [Lars Vogel's tutorial](http://www.vogella.com/tutorials/OSGiServices/article.html) on how to do it.
 
 ## Build locally
 Install [eclipse](http://www.eclipse.org/downloads/eclipse-packages/), for example a [package for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neonr) for your platform.
