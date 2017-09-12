@@ -14,7 +14,7 @@ To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-in
 The `result` variable will contain the EPackage generated in runtime. See also the [sample](https://github.com/enterpriseDomain/ClassMaker/tree/master/examples/org.enterprisedomain.sample/).
 
 ## Tests
-To run the tests, install the JDK and Eclipse. Run Eclipse within workspace contained in the parent folder, because the ${../workspace_loc} folder will also be used.
+To run the tests, install the JDK and Eclipse. Better, run Eclipse within workspace contained in the parent folder, because the ${../workspace_loc} folder will also be used.
 
 
 Open the Git perspective, clone the https://github.com/enterpriseDomain/ClassMaker.git repository, import projects, and launch the **JUnit Plug-in Test** with **Run As...** context menu on **org.enterprisedomain.classmaker.tests** project.
