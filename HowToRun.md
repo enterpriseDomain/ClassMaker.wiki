@@ -14,7 +14,7 @@ To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-in
 The `result` variable will contain the EPackage generated in runtime. See also the [sample](https://github.com/enterpriseDomain/ClassMaker/tree/master/examples/org.enterprisedomain.sample/).
 
 
-In case, if client class is not injected, `ClassMakerPlant` could be imported like any ordinary OSGi service.
+In case, if client class is not injected, `ClassMakerService` could be imported like any ordinary OSGi service.
 See, for example, [Lars Vogel's tutorial](http://www.vogella.com/tutorials/OSGiServices/article.html) on how to do it.
 
 ## Build locally
