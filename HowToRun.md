@@ -6,7 +6,7 @@ To use the ClassMaker, [install](http://www.vogella.com/tutorials/EclipseTargetP
 To use the E4 DI, import **javax.inject** and **org.eclipse.e4.core.di** plug-ins and place the following client code to injected class:
   
     @Inject
-    ClassMakerPlant classMaker;  
+    ClassMakerService classMaker;  
     //...  
     EPackage result = classMaker.make(dynamicEPackage);
 
