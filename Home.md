@@ -6,7 +6,7 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 
 ### Status Announce
-* Release version 0.7.902
+* Release version 0.7.902, update for Oxygen.1a
 
 * Bug fix release 0.7.901
 
