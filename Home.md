@@ -6,6 +6,10 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 
 ### Status Announce
+* Release version 0.7.902
+
+* Bug fix release 0.7.901
+
 * New version 0.7.9 works on Oxygen.
 
 * Works on Neon R3. Meta-models of any meta-level are possible.
