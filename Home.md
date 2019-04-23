@@ -2,7 +2,7 @@ Welcome to ClassMaker wiki!
 
 To run it see [HowToRun](HowToRun).
 
-See also https://classmaker.readthedocs.io/
+See also: https://classmaker.readthedocs.io/
 
 This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/class-supplier/ _(archived)_.
 
