@@ -40,7 +40,7 @@ Right click on the newly cloned repository on the **Git Repositories** view and 
 
 Please, install the Target Platform DSL https://github.com/eclipse-cbi/targetplatform-dsl.
 
-Open **org.enterprisedomain.target.tpd** file in **org.enterprisedomain.target** project and click "Set as Target Platform" in context menu.
+Find the **org.enterprisedomain.target.tpd** file in **org.enterprisedomain.target** project and select "Set as Target Platform" in it's context menu.
 
 Next steps are the same as in other sections.
 
