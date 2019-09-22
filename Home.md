@@ -8,6 +8,8 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 
 ### Status Announce
+* Works in 2019-06
+
 * Works in 2019-03
 
 * Release version 0.7.929, update for Oxygen.3a
