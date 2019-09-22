@@ -52,7 +52,7 @@ To run the tests, just install the JDK and Eclipse. Better, run Eclipse within w
 Open the Git perspective, clone the https://github.com/enterpriseDomain/ClassMaker.git repository, import projects, and launch the **JUnit Plug-in Test** with **Run As...** context menu on **org.enterprisedomain.classmaker.tests** project.
 
 
-The progress will be displayed in the **Console** View.
+The progress will be displayed in a **Console** View.
 
 
 ## Headless build
