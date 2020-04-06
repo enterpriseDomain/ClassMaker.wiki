@@ -18,7 +18,7 @@ In case, if client class is not injected, `ClassMakerService` could be imported 
 See, for example, [Lars Vogel's tutorial](http://www.vogella.com/tutorials/OSGiServices/article.html) on how to do it.
 
 ## Build locally
-Install [eclipse](https://www.eclipse.org/downloads/packages/), for example a package for RCP and RAP Developers for your platform. In **Help > Install New Software...** dialog paste the [DSL Target Platform Generator update site URL](http://download.eclipse.org/cbi/tpd/3.0.0-SNAPSHOT/) and install all. 
+Install [eclipse](https://www.eclipse.org/downloads/packages/), for example a package for RCP and RAP Developers for your platform.
 
 
 Launch it with the workspace contained in the parent folder (see [below](../wiki/HowToRun#tests)) and open the **Git** perspective with the menu **Window > Perspective > Open Perspective > Other...**.
