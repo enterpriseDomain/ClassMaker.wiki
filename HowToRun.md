@@ -18,7 +18,7 @@ In case, if client class is not injected, `ClassMakerService` could be imported 
 See, for example, [Lars Vogel's tutorial](http://www.vogella.com/tutorials/OSGiServices/article.html) on how to do it.
 
 ## Build locally
-Install [eclipse](http://www.eclipse.org/downloads/eclipse-packages/), for example a [package for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neonr) for your platform.
+Install [eclipse](https://www.eclipse.org/downloads/packages/), for example a package for RCP and RAP Developers for your platform. In **Help > Install New Software...** dialog paste the [DSL Target Platform Generator update site URL](http://download.eclipse.org/cbi/tpd/3.0.0-SNAPSHOT/) and install all. 
 
 
 Launch it with the workspace contained in the parent folder (see [below](../wiki/HowToRun#tests)) and open the **Git** perspective with the menu **Window > Perspective > Open Perspective > Other...**.
@@ -32,6 +32,7 @@ Alternatively, on the first page of **Clone Git Repository** wizard you can sele
 
 Right click on the newly cloned repository on the **Git Repositories** view and select the **Import Projects...** menu item. Select the root of Working Tree. On the next page you can choose specific projects. Select the leaf projects. **org.enterprisedomain.classmaker** from **bundles** folder and **org.enterprisedomain.classmaker.target** from **releng** are required to run the build.
 
+Also [install Tycho](https://o7planning.org/en/10139/install-tycho-into-eclipse).
 
 **org.enterprisedomain.classmaker.tests** are also neccessary if you want to run tests.
 
