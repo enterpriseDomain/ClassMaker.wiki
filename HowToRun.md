@@ -34,7 +34,7 @@ Right click on the newly cloned repository on the **Git Repositories** view and 
 
 Also [install Tycho](https://o7planning.org/en/10139/install-tycho-into-eclipse).
 
-**org.enterprisedomain.classmaker.tests** are also neccessary if you want to run tests.
+**org.enterprisedomain.classmaker.tests** are also neccessary if you want to run the tests.
 
 
 ***
