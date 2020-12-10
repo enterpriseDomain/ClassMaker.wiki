@@ -57,7 +57,7 @@ The progress will be displayed in a **Console** View.
 
 
 ## Headless build
-If you want to run a build without launching the Eclipse UI, use Maven.
+If you want to run a build with Maven.
 
 First, in Eclipse right-click the `ClassMaker`, choose **Run As > Maven Build**. Enter __clean verify__ in **Goals**.
  
