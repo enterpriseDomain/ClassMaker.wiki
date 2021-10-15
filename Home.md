@@ -8,6 +8,8 @@ This repo's mirror on Eclipse Labs: https://code.google.com/a/eclipselabs.org/p/
 
 
 ### Status Announce
+* Version 0.8.64 works in 2021-09
+
 * Version 0.8.37 works in 2021-06
 
 * Version 0.8.28 works in 2020-06
